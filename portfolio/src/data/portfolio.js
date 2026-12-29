@@ -82,9 +82,9 @@ export const about = {
 export const education = [
   {
     degree: "M.Sc. Computer Science and Information Technology",
-    institution: "Jain University", // [Confirm or edit - taken from your earlier portfolio README]
+    institution: "Jain University",
     period: "[Start year] - [End year]",
-    grade: "[CGPA / Percentage]",
+  
     points: [
       "[Add key subjects or specialisation, e.g. databases, cloud computing, data analytics]",
       "[Add your final-year project or dissertation title, if any]"
